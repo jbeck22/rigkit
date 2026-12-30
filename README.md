@@ -6,4 +6,4 @@ Public support page and privacy policy for Rigcam (iPhone) and Rigdesk (iPad). P
 
 ## Status
 
-- 2026-11-13: Rigcam 1.0 and Rigdesk 1.0 (build 16) were submitted to App Review and are waiting for review, with manual release. These two pages are the Support URL and Privacy Policy URL on both version pages. No page content changed with this note.
+Rigcam and Rigdesk 1.2 are on the App Store (2026-12-30). Every push to `main` updates the live pages.
